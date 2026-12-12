@@ -1,15 +1,8 @@
-<h1 align="center">
-	<br>
-	<img width="200" src="https://cdn.rawgit.com/sindresorhus/awesome/master/media/logo.svg" alt="awesome">
-	<br>
-</h1>
+# Websites for programmers
 
-[![Build Status](https://api.travis-ci.org/sdmg15/Best-websites-a-programmer-should-visit.svg?branch=master)](https://travis-ci.org/sdmg15/Best-websites-a-programmer-should-visit)
+A reading list for developers, organized by task. Start with [help for a tricky problem](#when-you-get-stuck), [coding exercises](#coding-practice-for-beginners) or [programming language resources](#sites-related-to-your-preferred-programming-language-for-me-c).
 
-# Best-websites-a-programmer-should-visit
-Some useful websites for programmers.
-
-When learning CS, there are some useful sites you must know to get always informed in order to do your technologies even better and learn new things. Here is a non exhaustive list of some sites you should visit. This list will get updated as soon as I can get another link, but you can also contribute by adding those you know :wink:
+This fork preserves [the original collection by sdmg15 and contributors](https://github.com/sdmg15/Best-websites-a-programmer-should-visit). The upstream repository is archived. Check publication dates and software versions before following older tutorials.
 
 **Note** : [Chinese Version](https://github.com/tuteng/Best-websites-a-programmer-should-visit-zh)
 
@@ -27,7 +20,7 @@ When learning CS, there are some useful sites you must know to get always inform
 <li><a href="#interview-preparation">Interview Preparation</a></li>
 <li><a href="#documentaries">Documentaries</a></li>
 <li><a href="#moocs-for-learning-something-new">MOOCs for learning something new</a></li>
-<li><a href="#sites-related-to-your-preferred-programming-language-for-me-java">Sites related to your preferred programming language (For me Java)</a></li>
+<li><a href="#sites-related-to-your-preferred-programming-language-for-me-c">Sites related to your preferred programming language (For me C++)</a></li>
 <li><a href="#learn-ai">Learn AI</a></li>
 <li><a href="#seminar--research-writing--talks-etc">Seminar , research writing , talks etc</a></li>
 <li><a href="#everything-in-one-place">Everything in one place</a></li>
